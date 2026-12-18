@@ -1,0 +1,120 @@
+[data-icon="map-pin"] {
+  --icon: url("assets/map-pin.svg");
+}
+[data-icon="paperclip"] {
+  --icon: url("assets/paperclip.svg");
+}
+[data-icon="clock-3"] {
+  --icon: url("assets/clock-3.svg");
+}
+[data-icon="download"] {
+  --icon: url("assets/download.svg");
+}
+[data-icon="activity"] {
+  --icon: url("assets/activity.svg");
+}
+[data-icon="layers"] {
+  --icon: url("assets/layers.svg");
+}
+[data-icon="stethoscope"] {
+  --icon: url("assets/stethoscope.svg");
+}
+[data-icon="palette"] {
+  --icon: url("assets/palette.svg");
+}
+[data-icon="database-backup"] {
+  --icon: url("assets/database-backup.svg");
+}
+[data-icon="circle-help"] {
+  --icon: url("assets/circle-help.svg");
+}
+[data-icon="grip-vertical"] {
+  --icon: url("assets/grip-vertical.svg");
+}
+[data-icon="calendar-days"] {
+  --icon: url("assets/calendar-days.svg");
+}
+[data-icon="clipboard-check"] {
+  --icon: url("assets/clipboard-check.svg");
+}
+[data-icon="keyboard"] {
+  --icon: url("assets/keyboard.svg");
+}
+[data-icon="chevron-down"] {
+  --icon: url("assets/chevron-down.svg");
+}
+[data-icon="notebook-text"] {
+  --icon: url("assets/notebook-text.svg");
+}
+[data-icon="cloud-check"] {
+  --icon: url("assets/cloud-check.svg");
+}
+[data-icon="external-link"] {
+  --icon: url("assets/external-link.svg");
+}
+[data-icon="printer"] {
+  --icon: url("assets/printer.svg");
+}
+[data-icon="arrow-up-right"] {
+  --icon: url("assets/arrow-up-right.svg");
+}
+[data-icon="check"] {
+  --icon: url("assets/check.svg");
+}
+[data-icon="x"] {
+  --icon: url("assets/x.svg");
+}
+[data-icon="upload"] {
+  --icon: url("assets/upload.svg");
+}
+[data-icon="users"] {
+  --icon: url("assets/users.svg");
+}
+[data-icon="layout-dashboard"] {
+  --icon: url("assets/layout-dashboard.svg");
+}
+[data-icon="rotate-ccw"] {
+  --icon: url("assets/rotate-ccw.svg");
+}
+[data-icon="receipt-text"] {
+  --icon: url("assets/receipt-text.svg");
+}
+[data-icon="shield-check"] {
+  --icon: url("assets/shield-check.svg");
+}
+[data-icon="package"] {
+  --icon: url("assets/package.svg");
+}
+[data-icon="search"] {
+  --icon: url("assets/search.svg");
+}
+[data-icon="list-checks"] {
+  --icon: url("assets/list-checks.svg");
+}
+[data-icon="ellipsis"] {
+  --icon: url(assets/ellipsis.svg);
+}
+[data-icon="plus"] {
+  --icon: url(assets/plus.svg);
+}
+[data-icon="pencil"] {
+  --icon: url(assets/pencil.svg);
+}
+[data-icon="pin"] {
+  --icon: url(assets/pin.svg);
+}
+[data-icon="trash-2"] {
+  --icon: url(assets/trash-2.svg);
+}
+[data-icon="arrow-up"] {
+  --icon: url(assets/arrow-up.svg);
+}
+[data-icon="arrow-down"] {
+  --icon: url(assets/arrow-down.svg);
+}
+[data-icon="arrow-up-to-line"] {
+  --icon: url(assets/arrow-up-to-line.svg);
+}
+[data-icon="arrow-down-to-line"] {
+  --icon: url(assets/arrow-down-to-line.svg);
+}

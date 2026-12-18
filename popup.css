@@ -1,0 +1,88 @@
+html,
+body.popup {
+  background: white;
+  width: 360px;
+}
+.popup header {
+  margin: 0 !important;
+  padding: 15px 18px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+.popup .brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  font-size: 20px;
+}
+.popup .brand img {
+  width: 36px;
+}
+.popup #version {
+  display: block;
+  margin: 0;
+}
+.popup nav {
+  display: grid;
+  gap: 4px;
+  margin: 10px;
+}
+.popup nav a {
+  font-size: 14px;
+  gap: 12px;
+  padding: 11px;
+  color: var(--ink);
+}
+.popup nav a:hover,
+.popup nav a:focus-visible {
+  background: var(--tint);
+  color: var(--brand);
+}
+.popup nav i:first-child {
+  color: var(--brand);
+  width: 20px;
+  height: 20px;
+}
+.popup nav i:last-child {
+  margin-left: auto;
+  color: var(--muted);
+  width: 16px;
+}
+.popup section {
+  padding: 17px 20px 20px;
+  background: #f7f8fc;
+  border-top: 1px solid var(--line);
+}
+.popup h2 {
+  font-size: 15px;
+  letter-spacing: -0.2px;
+}
+.popup p {
+  font-size: 13px;
+  margin: 4px 0 15px;
+}
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.actions button {
+  gap: 7px;
+  padding: 9px 5px;
+}
+.actions i {
+  width: 16px;
+  height: 16px;
+}
+#saveStatus:not(:empty) {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #107355;
+  overflow-wrap: anywhere;
+}
+#saveStatus.error {
+  color: #b91c1c;
+}
+
+.popup nav i { display: inline-block; }

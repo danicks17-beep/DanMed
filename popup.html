@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>DanMed</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body class="popup">
+    <header>
+      <div class="brand"><img src="assets/logo.svg" alt="" />DanMed</div>
+      <span id="version"></span>
+    </header>
+    <nav aria-label="Open DanMed">
+      <a href="dashboard.html#dashboard" target="_blank" rel="noopener"
+        ><i data-icon="layout-dashboard"></i>Dashboard<i
+          data-icon="arrow-up-right"
+        ></i
+      ></a>
+      <a href="dashboard.html#shortcuts" target="_blank" rel="noopener"
+        ><i data-icon="keyboard"></i>Edit shortcuts<i
+          data-icon="arrow-up-right"
+        ></i
+      ></a>
+    </nav>
+    <section>
+      <h2>Backup &amp; restore</h2>
+      <p>
+        Backups include settings, shortcuts and task data. Keep these files
+        private.
+      </p>
+      <div class="actions">
+        <button id="importSettings">
+          <i data-icon="upload"></i>Import backup
+        </button>
+        <button id="exportSettings" class="primary">
+          <i data-icon="download"></i>Export backup
+        </button>
+        <input
+          id="importFile"
+          type="file"
+          accept="application/json,.json"
+          hidden
+        />
+      </div>
+      <div role="status" id="saveStatus"></div>
+    </section>
+    <script src="settings.js"></script>
+    <script src="backup.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

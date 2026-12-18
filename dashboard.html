@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DanMed Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="icon" href="icon.png" />
+  </head>
+  <body>
+    <aside>
+      <a class="brand" href="#dashboard"
+        ><img src="assets/logo.svg" alt="" />DanMed</a
+      >
+      <nav>
+        <a href="#dashboard"><i data-icon="layout-dashboard"></i>Dashboard</a>
+        <a href="#shortcuts"><i data-icon="keyboard"></i>Shortcut editor</a>
+        <a href="#backup"
+          ><i data-icon="database-backup"></i>Backup &amp; restore</a
+        >
+      </nav>
+      <footer>
+        <button id="help"><i data-icon="circle-help"></i>About DanMed</button>
+        <div id="version"></div>
+      </footer>
+    </aside>
+    <main>
+      <header>
+        <h1>Dashboard</h1>
+        <div class="saved">
+          <i data-icon="cloud-check"></i
+          ><span id="saveStatus" role="status">Saved locally</span>
+        </div>
+        <button id="resetSettings">
+          <i data-icon="rotate-ccw"></i>Reset settings
+        </button>
+      </header>
+      <section id="dashboard" class="view">
+        <div class="banner">
+          <h2>DanMed extension <span id="state">Active</span></h2>
+          <p>Manage your workflow tools for ModMed EMA.</p>
+          <label class="master"
+            ><input
+              type="checkbox"
+              role="switch"
+              id="masterEnable"
+              checked
+            />Enable DanMed</label
+          >
+        </div>
+        <div class="stats">
+          <article>
+            <i data-icon="layers"></i>
+            <div>Active features<strong id="enabledCount"></strong></div>
+          </article>
+          <article>
+            <i data-icon="clock-3"></i>
+            <div>Saved snoozes<strong id="snoozeCount"></strong></div>
+          </article>
+          <article>
+            <i data-icon="palette"></i>
+            <div>Custom colors<strong id="colorCount"></strong></div>
+          </article>
+        </div>
+        <div class="heading">
+          <h2>Feature settings</h2>
+          <label class="search"
+            ><i data-icon="search"></i
+            ><input
+              type="search"
+              id="search"
+              placeholder="Search features"
+              aria-label="Search features"
+          /></label>
+        </div>
+        <div class="panel">
+          <div class="filters" role="group" aria-label="Filter by category">
+            <button aria-pressed="true">All features</button
+            ><button>Task management</button><button>ModMed shortcuts</button
+            ><button>Billing &amp; display</button>
+          </div>
+          <div id="settingsContainer"></div>
+          <p id="empty" hidden>No matching features in this category.</p>
+        </div>
+      </section>
+      <section class="view" id="shortcuts" hidden>
+        <div class="board-tools">
+          <p>
+            Drag cards within a list to reorder. Use <b>•••</b> to edit or move
+            a shortcut.
+          </p>
+          <label
+            ><i data-icon="search"></i
+            ><input
+              type="search"
+              id="cardSearch"
+              aria-label="Find shortcuts"
+              placeholder="Find shortcuts"
+          /></label>
+        </div>
+        <div id="shortcutEditors"></div>
+      </section>
+      <section class="view" id="backup" hidden>
+        <article>
+          <h2>Export backup</h2>
+          <p>
+            Save settings, shortcuts, snoozed tasks and colors as a JSON file.
+            Store it securely because it may contain task data.
+          </p>
+          <button id="exportSettings" class="primary">
+            <i data-icon="download"></i>Export backup
+          </button>
+        </article>
+        <article>
+          <h2>Restore from a backup</h2>
+          <p>
+            Choose a trusted DanMed JSON file. Imported categories replace the
+            corresponding data in this browser.
+          </p>
+          <button id="importSettings">
+            <i data-icon="upload"></i>Import backup</button
+          ><input
+            id="importFile"
+            type="file"
+            accept="application/json,.json"
+            hidden
+          />
+        </article>
+      </section>
+      <dialog>
+        <form method="dialog">
+          <button aria-label="Close"><i data-icon="x"></i></button>
+        </form>
+        <h2>About DanMed</h2>
+        <p>
+          DanMed adds workflow tools to ModMed EMA staff pages. Preferences are
+          saved in this browser.
+        </p>
+        <h3>Billing and insurance</h3>
+        <p>
+          ModMed updates can affect automated selections. Verify billing and
+          insurance workflows before using them in production.
+        </p>
+        <a
+          href="https://github.com/danicks17-beep/DanMed"
+          target="_blank"
+          rel="noreferrer"
+          >DanMed on GitHub <i data-icon="external-link"></i
+        ></a>
+      </dialog>
+    </main>
+    <script src="shortcut-data.js"></script>
+    <script src="settings.js"></script>
+    <script src="backup.js"></script>
+    <script src="editor.js"></script>
+    <script src="dashboard.js"></script>
+  </body>
+</html>
